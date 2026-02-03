@@ -2,9 +2,10 @@
   "name": "line-reference-copier",
   "displayName": "Line Reference Copier",
   "description": "Copy file line ranges referenced like (@file:10-20) to the clipboard and optionally send them to the terminal.",
-  "version": "0.0.1",
-  "publisher": "line-reference",
+  "version": "0.0.3",
+  "publisher": "RayLee",
   "license": "MIT",
+  "icon": "assets/logo.png",
   "repository": "https://github.com/undo-git-pull/line-reference-copier",
   "engines": {
     "vscode": "^1.85.0"
