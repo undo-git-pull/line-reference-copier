@@ -2,6 +2,10 @@
 
 This lightweight VS Code extension copies the text you have selected—or resolves references like `(@file:10-20)` and `@src/app/page.tsx:5-12`—into your clipboard, and optionally pushes the snippet into the active terminal.
 
+### Install
+
+Install from the VS Code Marketplace: `https://marketplace.visualstudio.com/items?itemName=RayLee.line-reference-copier`
+
 ### Usage
 
 1. Highlight lines in the editor.
