@@ -1,0 +1,52 @@
+{
+  "name": "line-reference-copier",
+  "displayName": "Line Reference Copier",
+  "description": "Copy file line ranges referenced like (@file:10-20) to the clipboard and optionally send them to the terminal.",
+  "version": "0.0.1",
+  "publisher": "line-reference",
+  "license": "MIT",
+  "repository": "https://github.com/undo-git-pull/line-reference-copier",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:lineReference.copy"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "lineReference.copy",
+        "title": "Copy Referenced Lines",
+        "category": "Line Reference"
+      }
+    ],
+    "configuration": {
+      "title": "Line Reference Copier",
+      "properties": {
+        "lineReference.autoSendToTerminal": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically send the reference to the active terminal without prompting."
+        },
+        "lineReference.sentToClipboard": {
+          "type": "boolean",
+          "default": false,
+          "description": "Write the reference to the clipboard."
+        },
+        "lineReference.focusTerminalAfterPaste": {
+          "type": "boolean",
+          "default": true,
+          "description": "Focus the terminal after pasting the reference."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "package": "npx --yes @vscode/vsce package"
+  },
+  "dependencies": {}
+}
